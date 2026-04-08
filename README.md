@@ -19,3 +19,9 @@ A blog application demonstrating pagination and content navigation built using R
 1. Clone the repository
 2. Run `npm install`
 3. Run `npm start`
+
+## Live Demo
+Check out live project here:
+[Blog-Pagination](https://blog-pagination-react.vercel.app/)
+
+Built by Anchal Bisht
